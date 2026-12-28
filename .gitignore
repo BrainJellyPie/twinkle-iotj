@@ -1,0 +1,10 @@
+# recordings, features, trained weights and results are never committed
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/.gitkeep
+/results/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
